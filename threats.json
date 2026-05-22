@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "blacklisted_packages": [
+    "com.phcleanquickly.cleanplus"
+  ],
+  "suspicious_patterns": [
+    "clean plus",
+    "quick clean"
+  ],
+  "malicious_hashes": [
+    "1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef"
+  ]
+}
